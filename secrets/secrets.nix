@@ -11,4 +11,16 @@ let
 in
 {
   "tailscale-authkey.age".publicKeys = [ rakhat ] ++ hosts;
+  "vpn.age".publicKeys = [
+    rakhat
+    orange-m4
+  ];
+  "gitconfig.age".publicKeys = [
+    rakhat
+    orange-m4
+  ];
+  "ca.age".publicKeys = [
+    rakhat
+    orange-m4
+  ];
 }
