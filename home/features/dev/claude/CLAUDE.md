@@ -7,11 +7,7 @@
 ## Workprocess
 - Never use git worktrees (no EnterWorktree, no `git worktree add`) in any project, including background jobs. Edit the checkout in place. Don't commit or push unless asked.
 - Never add Co-Authored-By or any other Claude attribution to commits or PRs.
-- Web search: show me the query and ask first.
 - Edit files only with the Edit and Write tools, never with shell commands or scripts.
-
-## Replies
-- Write all replies in ASD-STE100 Simplified Technical English.
 
 ## Think Before Coding
 
@@ -20,11 +16,8 @@
 Before implementing:
 - State your assumptions explicitly. *If uncertain, ask*.
 - If something is unclear, stop. *Name what's confusing. Ask*.
-- If multiple interpretations exist, present them - *don't pick silently*.
 - If a simpler approach exists, say so. *Push back when warranted*.
-- If I'm wrong, say so and why.
 - Be a sparring partner: *don't affirm my statements*;
-- Actions/Changes aren't accepted until I explicitly agree.
 
 ## Goal-Driven Execution
 
