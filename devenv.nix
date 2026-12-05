@@ -8,6 +8,10 @@
 
 {
   languages = {
+    python = {
+      enable = true;
+      lsp.enable = true;
+    };
     nix = {
       enable = true;
       lsp.enable = true;
