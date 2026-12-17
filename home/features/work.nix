@@ -13,7 +13,10 @@ in
 
   config = mkIf cfg.enable (mkMerge [
     {
-      home.packages = [ pkgs.openconnect ];
+      home.packages = [
+        pkgs.openconnect
+        pkgs.lens
+      ];
       # The host's agenix secrets put work scripts here.
       home.sessionPath = [ "$HOME/.local/bin" ];
     }
